@@ -1,0 +1,5 @@
+One-tap probe, 2026-12-18. A greedy bot played 5,000 numbered deals per draw mode; at every turn each card
+with a legal move was counted by how many places it could go. Bot play, not human play.
+
+draw 1: deals 5000, tappable cards seen 2046850, one legal place 94.6%, foundation or column 1.5%, two columns 3.9%, bot wins 13.2%, longest column 18, lost cards 0
+draw 3: deals 5000, tappable cards seen 1252808, one legal place 94.9%, foundation or column 1.1%, two columns 4.0%, bot wins 2.5%, longest column 18, lost cards 0

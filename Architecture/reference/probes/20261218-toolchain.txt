@@ -1,0 +1,32 @@
+Toolchain probe, 2026-12-18, Windows 11 Home 10.0.26300. Install scripts disabled.
+
+node v24.14.0
+vite 8.4.4
+vitest 5.1.2
+typescript 7.1.2
+@playwright/test 1.66.1
+@types/node 24.19.5
+
+== npm run build (two tsc projects, then vite build)
+✓ 5 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                0.24 kB │ gzip: 0.20 kB
+dist/assets/index-BrhYvBLx.js  1.03 kB │ gzip: 0.61 kB
+
+✓ built in 42ms
+exit 0
+
+== npm test (2,000 deals are permutations of 52 cards)
+ RUN  v5.1.2 (scratchpad)
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+
+== playwright test (deal 123456 matches Node; the SVG card decodes)
+engine chromium 159.0.4402.55
+engine webkit 27.2
+engine chromium 159.0.8154.108
+  3 passed (3.7s)
+
+== npm audit
+found 0 vulnerabilities

@@ -1,0 +1,8 @@
+HTTPS probe, 2026-12-18. Microsoft Edge 159.0.4402.55 through Playwright 1.66.1. The same local server was
+opened as localhost and as a plain-HTTP host name (mapped to 127.0.0.1 with --host-resolver-rules).
+
+http://localhost:4188/ { secureContext: true, serviceWorker: true, localStorage: 'object' }
+http://game.test:4188/ { secureContext: false, serviceWorker: false, localStorage: 'object' }
+
+Over plain HTTP the browser offers no service worker, so an installed or offline copy needs HTTPS.
+Saved data works either way.

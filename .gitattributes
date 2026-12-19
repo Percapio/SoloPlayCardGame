@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.svg -text
+*.zip binary
+*.png binary
+*.jpg binary
+tests/fixtures/golden-games.json -text
+Architecture/reference/** -text

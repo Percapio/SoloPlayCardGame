@@ -1,0 +1,51 @@
+Rules probes, 2026-12-19, Node v24.14.0. A throwaway prototype of the rules (core.mjs); not product code.
+
+== node shuffle-stats.mjs
+deals 1..1000000: position-by-card chi-square 2695 on 2601 degrees of freedom, z 1.30
+cards in the same place in deal n and n+1: mean 0.9980 (unrelated shuffles: 1.0000, standard error 0.0010)
+deals sharing their first nine cards: 0
+deal 1: permutation
+  4S 7C 6C 8H KC JC 2S TC AD AS 6H 5D QD 3H KH 7D TD 3C 8D QC 4H 6S JH 5H AH 5S 3D 2C 4C 7S TS KS 9D AC QS JD 5C 2D 2H KD TH 3S JS 9S 4D 9C 8S 8C 6D 7H QH 9H
+deal 2: permutation
+  9H KH 4S TS 3C 7D 6D 3S 2D 6H 7S KC QD 5D TC QC 2H 7H 8S 8D JS JC QH 9C JD QS JH 6C KS 7C AC 4H 2S 9D AS KD TD 4C 6S 3H 5H 8C 3D 8H 9S 2C 5S TH AH AD 5C 4D
+deal 123456789: permutation
+  7D 5D 3C 2C 7H 2D 4C 4H 2S 6C TC 9H AD 6S QD 8H 5C KH 9D KS 2H 6H 5H JS 4S AC 3S 7C 6D AH AS 9C 5S QS 4D JD 7S TS JC KD QH QC 8S 8C 3D KC 9S 3H JH TD 8D TH
+deal 999999999: permutation
+  8S 7H 6S 2S 9S 4H JS TS KC 3D KS AD 5D 5H QS 6H JH 7D JD TD 7C 2H AS TH 7S 6C 3S 4C QD 5C 3C 4S AC JC 2C 8D 2D KH 8C QC TC 9D 3H KD 8H 5S 4D 9C QH 9H 6D AH
+
+== node neighbours.mjs
+from 1000001: mean 1.0000
+from 100000001: mean 0.9998
+from 250000001: mean 0.9989
+from 500000001: mean 1.0002
+from 750000001: mean 0.9985
+from 998000000: mean 0.9993
+all six ranges: mean 0.99943, standard error 0.00041
+
+== node games.mjs
+draw 1: 20000 bot games, 2569 won; moves in a won game: median 121, longest 188; winning scores 660..740
+  games that turned every column card: 2569; finish offered in 2569, never offered in 0; longest finish 88 moves (44 stock turns); bad positions 0
+  shortest win: deal 13202, 96 moves, score 670
+draw 3: 20000 bot games, 526 won; moves in a won game: median 108, longest 140; winning scores 665..735
+  games that turned every column card: 624; finish offered in 532, never offered in 92; longest finish 58 moves (26 stock turns); bad positions 0
+  shortest win: deal 1359, 83 moves, score 685
+random legal play: 3,000 games, 900000 moves, every position kept 52 distinct cards and legal runs, every replay matched; lowest score -610
+  move kinds {"column-to-column":458549,"turn-stock":116436,"waste-to-column":25010,"column-to-foundation":149994,"foundation-to-column":143497,"waste-to-foundation":6514}
+replaying 10,000 moves: 1.1 ms
+golden games 13202/draw 1/96 moves/670; 1359/draw 3/83 moves/685; 15838/draw 3/300 moves/-120; 23757/draw 1/300 moves/-90
+
+== node layout-check.mjs
+in card heights: foundations rail 4.58, longest column (6 face down, 13 face up) 4.52, board width 8.1429, stats and buttons 1.62
+684x385: card 60x84, longest column ends 380 of 385, board 684 of 684 wide, stats area 66x136
+1024x576: card 90x126, longest column ends 568 of 576, board 1024 of 1024 wide, stats area 99x204
+1280x585: card 91x128, longest column ends 577 of 585, board 1040 of 1280 wide, stats area 100x207
+1366x625: card 97x136, longest column ends 617 of 625, board 1111 of 1366 wide, stats area 107x221
+1440x810: card 126x177, longest column ends 799 of 810, board 1440 of 1440 wide, stats area 139x286
+1920x950: card 148x207, longest column ends 938 of 950, board 1689 of 1920 wide, stats area 163x336
+2560x1300: card 186x260, longest column ends 1175 of 1300, board 2117 of 2560 wide, stats area 204x421
+3840x2000: card 186x260, longest column ends 1175 of 2000, board 2117 of 3840 wide, stats area 204x421
+
+== node finish-cases.mjs (adds the finishes section to golden-games.json)
+draw 1, offered true: deal 6 after 84 moves, finish 26 moves (4 stock turns), stock and waste 6
+draw 3, offered true: deal 126 after 74 moves, finish 30 moves (1 stock turns), stock and waste 4
+draw 3, offered false: deal 8 after 69 moves, finish 0 moves (0 stock turns), stock and waste 11

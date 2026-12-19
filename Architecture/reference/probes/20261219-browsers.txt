@@ -1,0 +1,41 @@
+Browser probe, 2026-12-19, Windows 11 Home 10.0.26300, Playwright 1.66.1, Vite 8.4.4 production build.
+Real mouse input through each browser's input pipeline. Events are listed in order; repeats are collapsed.
+Page policy: default-src 'none'; script-src, style-src, font-src 'self'; img-src 'self' data:.
+
+  4 passed (7.5s)
+chrome  board behind dialog: no events
+chrome  default image: down > move > dragstart > pointercancel > lostpointercapture
+chrome  draggable=false: down > move > drop > lostpointercapture
+chrome  escape: down > move > escape > lostpointercapture > up-ignored
+chrome  golden deals: same as Node
+chrome  moved to: matrix(1, 0, 0, 1, 120, 90)
+chrome  policy: csp:script-src-elem > csp:connect-src, injected script ran: false
+chrome  version: 159.0.8154.108
+edge    board behind dialog: no events
+edge    default image: down > move > dragstart > pointercancel > lostpointercapture
+edge    draggable=false: down > move > drop > lostpointercapture
+edge    escape: down > move > escape > lostpointercapture > up-ignored
+edge    golden deals: same as Node
+edge    moved to: matrix(1, 0, 0, 1, 120, 90)
+edge    policy: csp:script-src-elem > csp:connect-src, injected script ran: false
+edge    version: 159.0.4402.55
+firefox board behind dialog: no events
+firefox default image: down > dragstart > pointercancel > lostpointercapture
+firefox draggable=false: down > move > drop > lostpointercapture
+firefox escape: down > move > escape > lostpointercapture > up-ignored
+firefox golden deals: same as Node
+firefox moved to: matrix(1, 0, 0, 1, 120.083, 89.8333)
+firefox policy: csp:script-src-elem > csp:connect-src, injected script ran: false
+firefox version: 162.0.1
+webkit  board behind dialog: no events
+webkit  default image: down > move > dragstart
+webkit  draggable=false: down > move > drop > lostpointercapture
+webkit  escape: down > move > escape > lostpointercapture > up-ignored
+webkit  golden deals: same as Node
+webkit  moved to: matrix(1, 0, 0, 1, 120, 90)
+webkit  policy: csp:script-src-elem > csp:connect-src, injected script ran: false
+webkit  version: 27.2
+
+TypeScript 7.1.2 probe: src/core compiled with lib ES2022 and no types
+clean core: passes
+src/core/leak.ts(1,21): error TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.

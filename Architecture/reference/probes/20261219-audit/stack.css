@@ -1,0 +1,5 @@
+#board { position: relative; width: 1000px; height: 560px; }
+.card { position: absolute; left: 0; top: 0; width: 90px; height: 126px; background: #fdfaf2; outline: 1px solid #888; }
+.gliding { transition: transform 160ms linear; }
+.raised-plain { z-index: 1000; }
+.raised-important { z-index: 1000 !important; }

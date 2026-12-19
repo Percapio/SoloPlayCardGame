@@ -1,0 +1,5 @@
+#board { position: absolute; left: 0; top: 0; width: 600px; height: 400px; background: #3f6a73; }
+#rail { position: absolute; left: 700px; top: 50px; width: 120px; height: 40px; }
+#dialog { width: 300px; height: 200px; }
+.noselect { -webkit-user-select: none; user-select: none; }
+#deal { -webkit-user-select: text; user-select: text; }

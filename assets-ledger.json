@@ -1,0 +1,373 @@
+[
+  {
+    "path": "cards/2C.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "f843c66acbd21ac4ef5eeb9529e140ac46a46dc1913cc693ed7c72574f47c985"
+  },
+  {
+    "path": "cards/2D.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "5cc93093835efd3612dbe0eb2e2c113091f14435598215fc7c343411eea66b3a"
+  },
+  {
+    "path": "cards/2H.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "f8dd42a1396150f7843afe83852dc1f3327f9cf2a9186933c4e4ab238cbca1db"
+  },
+  {
+    "path": "cards/2S.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "8d2f17015687cda5e96769c057c6a8aee2ff38b5477609f1448c046355dd8209"
+  },
+  {
+    "path": "cards/3C.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "19cd44663bceee245e46b348fa96d96cd4a1f37a2ac3be38e43473288cb75796"
+  },
+  {
+    "path": "cards/3D.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "e61bfe67f17c42ebfd90e68ff6f03eb433b1f98e7ae30bf12b4b45c06ec86fd8"
+  },
+  {
+    "path": "cards/3H.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "68fe5d330ebe0d336706eb1966ea0e7ffa4787d1a456e9a6129e6365174fae08"
+  },
+  {
+    "path": "cards/3S.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "e0fcd8c4e279ccafc18f0cf1f2e9cba20275e29c603c4cb59b73dd8c888da429"
+  },
+  {
+    "path": "cards/4C.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "edc07a42eabaad5a99ef161a15f28adc28e6e12235fc9cf1538ac71278cfb749"
+  },
+  {
+    "path": "cards/4D.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "730b6ce8927c4d05eebac5a50c369ffb1ab253c4a892aae6ba265af1a5dc1d71"
+  },
+  {
+    "path": "cards/4H.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "0d4eab3b5b4e5e354d175f6b39144524547697f622ec4eee1b05de49c2cc0635"
+  },
+  {
+    "path": "cards/4S.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "8e3c448b4b09b8776f8de327ac1b8e5ffd2f4a51554bf70fb88e46b27fb7667a"
+  },
+  {
+    "path": "cards/5C.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "8425e5b2b7b80c88140a0fdbe4d4ca7e26c399f07a9ec55047eada03f0745c29"
+  },
+  {
+    "path": "cards/5D.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "563f09f07594d75f3837cb1fa09d10dfcac356035ffd1ef4a17a335be7537064"
+  },
+  {
+    "path": "cards/5H.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "7a79ff106cc002c7b44dfb3f847f77e174e22efc4b85363e06ca6ab81353beb0"
+  },
+  {
+    "path": "cards/5S.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "929fa5f9c55afde6880089cc7a86a2610fb29187aed12e06bf438e3ab7d6ed24"
+  },
+  {
+    "path": "cards/6C.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "c1bcc3a2e5755c04e356ba8317f3eb39ff385fb4ea53a98c40f1d7267b071741"
+  },
+  {
+    "path": "cards/6D.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "614444746b1a98366b846e0c3ebe11d845591ec32fb56698872753fb549359f6"
+  },
+  {
+    "path": "cards/6H.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "094eb99d3e9b99b7c1d7967483b622e546fb1733640740e96ce261aa4039ff6f"
+  },
+  {
+    "path": "cards/6S.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "633ce8a9e02f35a3b187b2d4dfe1edf5fb37dd8ffbca0a03f0c416b3152b3270"
+  },
+  {
+    "path": "cards/7C.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "4a900aae0b36e5686740a4e69de8cd976f52c91b232a0edc60b205c45f559a24"
+  },
+  {
+    "path": "cards/7D.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "e83d1d02ffa2045f3795944c4c933e54de9b5cd1baa6fdf99bc59ba5c3d054e4"
+  },
+  {
+    "path": "cards/7H.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "e6cef38beec1a17f8855dc1ecb07078d6f7136827888c04b6c13823e4d0e48a1"
+  },
+  {
+    "path": "cards/7S.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "8dd50bfa3f9dc661e72f83bc17f3ee4d0762e795e2734acc25df2d8b3eacc4f1"
+  },
+  {
+    "path": "cards/8C.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "405cb026ac9dc69c853a375f065f03a02663a8b4fd6f68cebdb1fb381e9410a7"
+  },
+  {
+    "path": "cards/8D.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "fea6337cb69509a6090088cfdb4ba58746c9cd01a0cf5c6845e383383fcd241c"
+  },
+  {
+    "path": "cards/8H.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "38138f29c2670817beb793b6735b047cf176ab6b2258cf849e5a6cd6771a081c"
+  },
+  {
+    "path": "cards/8S.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "80dd38468dbd0ae97449fcbdb2b22b312e0af045df21dc844fd818ff531eb7d0"
+  },
+  {
+    "path": "cards/9C.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "78ad1488dc3fb724eb172c652dafd06d6479ec7ea6841cbb40706eef14aecdae"
+  },
+  {
+    "path": "cards/9D.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "24c44c43ee62f2911cc221a8081fa3fe20424a2da8a55185db55a6b94401b9f8"
+  },
+  {
+    "path": "cards/9H.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "f5299433b20ac8b21ff64d6e14200dd13bbd7ad29436fd9389d68e9051de6ca7"
+  },
+  {
+    "path": "cards/9S.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "1f55c1b6e5861898f32cfb0756ae488eab7ea20b6c0d7a8e490505600ec56a9a"
+  },
+  {
+    "path": "cards/AC.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "0fd9d816ca7f56ccbb0b1e00adec9530cc74b4eddff5a58d09472de6f09d63f4"
+  },
+  {
+    "path": "cards/AD.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "63c9c84ac37635c5f6d0b3dae80bb8b182d10c5df3ad0b383f0645511d0dab38"
+  },
+  {
+    "path": "cards/AH.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "7e67e9968e08882326cdc884d71eecc244dd81397cdb2a088548027b37bd36c0"
+  },
+  {
+    "path": "cards/AS.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "2e392dc0b175da76564eaff2b6f26539723b13b27cba4bfc7e3f8fb57a5e4056"
+  },
+  {
+    "path": "cards/JC.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "46e08196f874ec320c541e0ceedbc1d0a9865e5d5c86ed7740becc1b91314d94"
+  },
+  {
+    "path": "cards/JD.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "4969b1c5844b804305412c46c5562e33e2bcc9c6f92e5e82bb901ada51fec2be"
+  },
+  {
+    "path": "cards/JH.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "4a9b6963554119dfc4be8e0e9339136b8de64de83b575277b317b98d86db1150"
+  },
+  {
+    "path": "cards/JS.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "bcab82edd998c876591c7fe15907b2f2d6d37bf1bd96eba73ee6b7be4337624b"
+  },
+  {
+    "path": "cards/KC.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "7413940a017e428c5f04ee5751ddd6ccbb98bc5394946f77bcd721e7051e7628"
+  },
+  {
+    "path": "cards/KD.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "e4c3a89be21ebbe03c2a509e78ef1c80baa998d68e82ff3683a73aa6323eafe9"
+  },
+  {
+    "path": "cards/KH.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "214fb20f4e2bec7f309d161057b790b1accd26785d9365620cda3b5e07912867"
+  },
+  {
+    "path": "cards/KS.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "c4b09bd0adcd256bb67eb27d52ce83998c3cdca5e7f581b0342cc10179f15957"
+  },
+  {
+    "path": "cards/QC.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "2391e8a3bd5385d02774677288f6e092bd68f5995b0c9d06ccb30285e69f0a6b"
+  },
+  {
+    "path": "cards/QD.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "a30b3d768211a4471e990d04fdf457cb7f396078ee3d0b150e621d5b62f7d1f2"
+  },
+  {
+    "path": "cards/QH.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "37a64ec1c3b6c8a2b9b154cc7d072908b68059c258b774c29761f37a7afbae60"
+  },
+  {
+    "path": "cards/QS.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "0fc39530f902d982c0f7a5d075dfb3fa3b664ad53c29d0bc551d2f6c0f7f45be"
+  },
+  {
+    "path": "cards/TC.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "6370d33a10ce438ec6d7ed1b1f6240f9c9ee80223da74c9fea9f6cc0b082c3d3"
+  },
+  {
+    "path": "cards/TD.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "1a41f8576cb97f3737b82448dfa15ca94b10abf9a4763a9a5fd76a24fdceed69"
+  },
+  {
+    "path": "cards/TH.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "66661ba973d91c5cf4de94ed8a56fcbb3fdbcc62528cc3c776ceeea90c674092"
+  },
+  {
+    "path": "cards/TS.svg",
+    "origin": "https://www.me.uk/cards/ (Adrian Kennard), settings in Architecture/reference/cards/SOURCE.md",
+    "licence": "CC0-1.0",
+    "date": "2026-12-18",
+    "sha256": "d766ab1842937a2850226ec2160e9c937980acc9d3b921439f1f5adb18f9080e"
+  },
+  {
+    "path": "cards/back.svg",
+    "origin": "Made for this project, Architecture/reference/looks/back-a-tile.svg",
+    "licence": "Own work",
+    "date": "2026-12-18",
+    "sha256": "a1d556274ddc981b621a10b2b4702768f36cd812013989ac5ac1ab937a8b468f"
+  }
+]

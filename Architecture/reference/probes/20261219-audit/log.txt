@@ -1,0 +1,231 @@
+Audit probes for 20261219-PlayableBoard, 2026-12-19, Windows 11 Home 10.0.26300, Node v24.14.0.
+Throwaway code; not product code. Playwright 1.66.1, headless; Vite 8.4.4 production build with the plan's
+page policy, served by a small Node server that logs requests. Real mouse and keyboard input.
+
+== node core-checks.mjs (against ../20261219-rules/core.mjs)
+2.1 count 1.5: {"deal":1,"step":1,"from":2,"to":6,"cards":51}
+2.1 from as text: {"deal":1,"from":"1","to":4,"cards":53}
+5.1 deal 1359 after 40 moves, face-down cards: 4
+finish first offered: deal 13202 after 70 moves of 96
+finish first offered: deal 1359 after 68 moves of 83
+finish first offered: deal 15838 after null moves of 300
+finish first offered: deal 23757 after null moves of 300
+2.2 finishing_moves on a fresh deal: 0 moves
+7.1 1000000 characters: 14.4 ms -> 7
+7.1 10000000 characters: 107.0 ms -> 7
+7.1 50000000 characters: 629.3 ms -> 7
+
+== playwright test with no test files
+Error: No tests found
+exit 1
+
+== probe.pw.ts
+icon: what the server was asked for, with and without <link rel=icon href=cards/back.svg>
+stack: a three-card run glides across six columns with higher depth. overWall = frames where it was on top;
+  inOrder = frames where the run kept its own order. plain = class with z-index, important = the same with
+  !important, inline = z-index written per card as 1000 + depth. stale = events heard after a glide was
+  replaced at 80 ms. deadline = one 240 ms timer per card; movingLow = moving frames without the raise.
+capture: a press interrupted by a key. keep = capture not released; release = released; board / page =
+  released with user-select: none there; mousedown = released with mousedown prevented on the board.
+rail: eight rows with the longest values; share = text size in card heights; faults = rows that don't fit.
+
+edge    icon link : server saw /cards/back.svg 200; console errors 0; version 159.0.4402.55
+edge    no link   : server saw /noicon.html 200, /favicon.ico 404; console errors 1 (Failed to load resource: the server responded with a status of 404 (Not Found))
+edge    stack plain     : {"zIndex":"30","samples":15,"overWall":0,"inOrder":0}
+edge    stack important : {"zIndex":"1000","samples":15,"overWall":15,"inOrder":0}
+edge    stack inline    : {"zIndex":"1030","samples":15,"overWall":15,"inOrder":15}
+edge    stack stale     : {"events":["transitioncancel during glide 2","transitionend during glide 2"],"took":true}
+edge    stack deadline  : {"moving":83,"movingLow":0,"settled":"30","jumped":300}
+edge    stack liftReturn: {"midway":true,"end":20}
+edge    stack console errors: 0
+edge    capture keep              interrupt  : board pointermove > board down > page selectstart > board pointermove > interrupted, capture held > board pointermove > board pointerup > board lostpointercapture; selected 0 characters
+edge    capture keep              next click : rail click
+edge    capture keep              open dialog: board pointermove > board down > page selectstart > board pointermove > interrupted, capture held; dialog open true
+edge    capture keep              release btn: board pointermove > board pointerup > board lostpointercapture
+edge    capture keep              next click : dialog click
+edge    capture keep              typing     : 456
+edge    capture release           interrupt  : board pointermove > board down > page selectstart > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 1 characters
+edge    capture release           next click : rail click
+edge    capture release           open dialog: board pointermove > board down > board pointermove > page dragstart > board lostpointercapture; dialog open false
+edge    capture release           after up   : none
+edge    capture release-board     interrupt  : board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 0 characters
+edge    capture release-board     next click : rail click
+edge    capture release-board     open dialog: board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture; dialog open true
+edge    capture release-board     release btn: none
+edge    capture release-board     next click : dialog click
+edge    capture release-board     typing     : 456
+edge    capture release-page      interrupt  : board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 0 characters
+edge    capture release-page      next click : rail click
+edge    capture release-page      open dialog: board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture; dialog open true
+edge    capture release-page      release btn: none
+edge    capture release-page      next click : dialog click
+edge    capture release-page      typing     : 456
+edge    capture release-mousedown interrupt  : board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 0 characters
+edge    capture release-mousedown next click : rail click
+edge    capture release-mousedown open dialog: board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture; dialog open true
+edge    capture release-mousedown release btn: none
+edge    capture release-mousedown next click : dialog click
+edge    capture release-mousedown typing     : 456
+edge    rail 1024x576 share 0.105: {"card":126,"font":13.2,"box":"99x204","row":25.5,"faults":["tight Deal999999999"]}
+edge    rail 1024x576 share 0.1: {"card":126,"font":12.6,"box":"99x204","row":25.5,"faults":[]}
+edge    rail 1024x576 share 0.095: {"card":126,"font":11.9,"box":"99x204","row":25.5,"faults":[]}
+edge    rail 684x385 share 0.105: {"card":84,"font":8.8,"box":"66x136","row":17,"faults":["tight Deal999999999"]}
+edge    rail 684x385 share 0.1: {"card":84,"font":8.4,"box":"66x136","row":17,"faults":[]}
+edge    rail 684x385 share 0.095: {"card":84,"font":8,"box":"66x136","row":17,"faults":[]}
+edge    rail 1440x810 share 0.105: {"card":177,"font":18.6,"box":"139x286","row":35.8,"faults":[]}
+edge    rail 1440x810 share 0.1: {"card":177,"font":17.7,"box":"139x286","row":35.8,"faults":[]}
+edge    rail 1440x810 share 0.095: {"card":177,"font":16.8,"box":"139x286","row":35.8,"faults":[]}
+edge    rail 1920x950 share 0.105: {"card":207,"font":21.8,"box":"163x336","row":42,"faults":[]}
+edge    rail 1920x950 share 0.1: {"card":207,"font":20.7,"box":"163x336","row":42,"faults":[]}
+edge    rail 1920x950 share 0.095: {"card":207,"font":19.7,"box":"163x336","row":42,"faults":[]}
+chrome  icon link : server saw /cards/back.svg 200; console errors 0; version 159.0.8154.108
+chrome  no link   : server saw /noicon.html 200, /favicon.ico 404; console errors 1 (Failed to load resource: the server responded with a status of 404 (Not Found))
+chrome  stack plain     : {"zIndex":"30","samples":15,"overWall":0,"inOrder":0}
+chrome  stack important : {"zIndex":"1000","samples":15,"overWall":15,"inOrder":0}
+chrome  stack inline    : {"zIndex":"1030","samples":15,"overWall":15,"inOrder":15}
+chrome  stack stale     : {"events":["transitioncancel during glide 2","transitionend during glide 2"],"took":true}
+chrome  stack deadline  : {"moving":82,"movingLow":0,"settled":"30","jumped":300}
+chrome  stack liftReturn: {"midway":true,"end":20}
+chrome  stack console errors: 0
+chrome  capture keep              interrupt  : board pointermove > board down > page selectstart > board pointermove > interrupted, capture held > board pointermove > board pointerup > board lostpointercapture; selected 0 characters
+chrome  capture keep              next click : rail click
+chrome  capture keep              open dialog: board pointermove > board down > page selectstart > board pointermove > interrupted, capture held; dialog open true
+chrome  capture keep              release btn: board pointermove > board pointerup > board lostpointercapture
+chrome  capture keep              next click : dialog click
+chrome  capture keep              typing     : 456
+chrome  capture release           interrupt  : board pointermove > board down > page selectstart > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 1 characters
+chrome  capture release           next click : rail click
+chrome  capture release           open dialog: board pointermove > board down > board pointermove > page dragstart > board lostpointercapture; dialog open false
+chrome  capture release           after up   : none
+chrome  capture release-board     interrupt  : board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 0 characters
+chrome  capture release-board     next click : rail click
+chrome  capture release-board     open dialog: board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture; dialog open true
+chrome  capture release-board     release btn: none
+chrome  capture release-board     next click : dialog click
+chrome  capture release-board     typing     : 456
+chrome  capture release-page      interrupt  : board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 0 characters
+chrome  capture release-page      next click : rail click
+chrome  capture release-page      open dialog: board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture; dialog open true
+chrome  capture release-page      release btn: none
+chrome  capture release-page      next click : dialog click
+chrome  capture release-page      typing     : 456
+chrome  capture release-mousedown interrupt  : board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 0 characters
+chrome  capture release-mousedown next click : rail click
+chrome  capture release-mousedown open dialog: board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture; dialog open true
+chrome  capture release-mousedown release btn: none
+chrome  capture release-mousedown next click : dialog click
+chrome  capture release-mousedown typing     : 456
+chrome  rail 1024x576 share 0.105: {"card":126,"font":13.2,"box":"99x204","row":25.5,"faults":["tight Deal999999999"]}
+chrome  rail 1024x576 share 0.1: {"card":126,"font":12.6,"box":"99x204","row":25.5,"faults":[]}
+chrome  rail 1024x576 share 0.095: {"card":126,"font":11.9,"box":"99x204","row":25.5,"faults":[]}
+chrome  rail 684x385 share 0.105: {"card":84,"font":8.8,"box":"66x136","row":17,"faults":["tight Deal999999999"]}
+chrome  rail 684x385 share 0.1: {"card":84,"font":8.4,"box":"66x136","row":17,"faults":[]}
+chrome  rail 684x385 share 0.095: {"card":84,"font":8,"box":"66x136","row":17,"faults":[]}
+chrome  rail 1440x810 share 0.105: {"card":177,"font":18.6,"box":"139x286","row":35.8,"faults":[]}
+chrome  rail 1440x810 share 0.1: {"card":177,"font":17.7,"box":"139x286","row":35.8,"faults":[]}
+chrome  rail 1440x810 share 0.095: {"card":177,"font":16.8,"box":"139x286","row":35.8,"faults":[]}
+chrome  rail 1920x950 share 0.105: {"card":207,"font":21.8,"box":"163x336","row":42,"faults":[]}
+chrome  rail 1920x950 share 0.1: {"card":207,"font":20.7,"box":"163x336","row":42,"faults":[]}
+chrome  rail 1920x950 share 0.095: {"card":207,"font":19.7,"box":"163x336","row":42,"faults":[]}
+firefox icon link : server saw /cards/back.svg 200; console errors 0; version 162.0.1
+firefox no link   : server saw /noicon.html 200, /favicon.ico 404; console errors 0
+firefox stack plain     : {"zIndex":"30","samples":15,"overWall":0,"inOrder":0}
+firefox stack important : {"zIndex":"1000","samples":15,"overWall":15,"inOrder":0}
+firefox stack inline    : {"zIndex":"1030","samples":15,"overWall":15,"inOrder":15}
+firefox stack stale     : {"events":["transitioncancel during glide 2","transitionend during glide 2"],"took":true}
+firefox stack deadline  : {"moving":83,"movingLow":0,"settled":"30","jumped":300}
+firefox stack liftReturn: {"midway":true,"end":20}
+firefox stack console errors: 0
+firefox capture keep              interrupt  : board pointermove > board down > board pointermove > page selectstart > board pointermove > interrupted, capture held > board pointermove > board pointerup > board lostpointercapture; selected 1 characters
+firefox capture keep              next click : rail click
+firefox capture keep              open dialog: board pointermove > board down > board pointermove > page selectstart > board pointermove > interrupted, capture held; dialog open true
+firefox capture keep              release btn: board pointermove > board pointerup > board lostpointercapture
+firefox capture keep              next click : dialog click
+firefox capture keep              typing     : 456
+firefox capture release           interrupt  : board pointermove > board down > board pointermove > page selectstart > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 4 characters
+firefox capture release           next click : rail click
+firefox capture release           open dialog: board pointermove > board down > board pointermove > page selectstart > board pointermove > interrupted, capture free; dialog open true
+firefox capture release           release btn: board lostpointercapture
+firefox capture release           next click : dialog click
+firefox capture release           typing     : 456
+firefox capture release-board     interrupt  : board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 0 characters
+firefox capture release-board     next click : rail click
+firefox capture release-board     open dialog: board pointermove > board down > board pointermove > interrupted, capture free; dialog open true
+firefox capture release-board     release btn: board lostpointercapture
+firefox capture release-board     next click : dialog click
+firefox capture release-board     typing     : 456
+firefox capture release-page      interrupt  : board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 0 characters
+firefox capture release-page      next click : rail click
+firefox capture release-page      open dialog: board pointermove > board down > board pointermove > interrupted, capture free; dialog open true
+firefox capture release-page      release btn: board lostpointercapture
+firefox capture release-page      next click : dialog click
+firefox capture release-page      typing     : 456
+firefox capture release-mousedown interrupt  : board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 0 characters
+firefox capture release-mousedown next click : rail click
+firefox capture release-mousedown open dialog: board pointermove > board down > board pointermove > interrupted, capture free; dialog open true
+firefox capture release-mousedown release btn: board lostpointercapture
+firefox capture release-mousedown next click : dialog click
+firefox capture release-mousedown typing     : 456
+firefox rail 1024x576 share 0.105: {"card":126,"font":13.2,"box":"99x204","row":25.5,"faults":["tight Deal999999999"]}
+firefox rail 1024x576 share 0.1: {"card":126,"font":12.6,"box":"99x204","row":25.5,"faults":[]}
+firefox rail 1024x576 share 0.095: {"card":126,"font":11.9,"box":"99x204","row":25.5,"faults":[]}
+firefox rail 684x385 share 0.105: {"card":84,"font":8.8,"box":"66x136","row":17,"faults":["tight Deal999999999"]}
+firefox rail 684x385 share 0.1: {"card":84,"font":8.4,"box":"66x136","row":17,"faults":[]}
+firefox rail 684x385 share 0.095: {"card":84,"font":8,"box":"66x136","row":17,"faults":[]}
+firefox rail 1440x810 share 0.105: {"card":177,"font":18.6,"box":"139x286","row":35.8,"faults":[]}
+firefox rail 1440x810 share 0.1: {"card":177,"font":17.7,"box":"139x286","row":35.8,"faults":[]}
+firefox rail 1440x810 share 0.095: {"card":177,"font":16.8,"box":"139x286","row":35.8,"faults":[]}
+firefox rail 1920x950 share 0.105: {"card":207,"font":21.8,"box":"163x336","row":42,"faults":[]}
+firefox rail 1920x950 share 0.1: {"card":207,"font":20.7,"box":"163x336","row":42,"faults":[]}
+firefox rail 1920x950 share 0.095: {"card":207,"font":19.7,"box":"163x336","row":42,"faults":[]}
+webkit  icon link : server saw no icon request; console errors 0; version 27.2
+webkit  no link   : server saw /noicon.html 200; console errors 0
+webkit  stack plain     : {"zIndex":"30","samples":6,"overWall":0,"inOrder":0}
+webkit  stack important : {"zIndex":"1000","samples":6,"overWall":6,"inOrder":0}
+webkit  stack inline    : {"zIndex":"1030","samples":6,"overWall":6,"inOrder":6}
+webkit  stack stale     : {"events":["transitioncancel during glide 2","transitionend during glide 2"],"took":true}
+webkit  stack deadline  : {"moving":38,"movingLow":0,"settled":"30","jumped":300}
+webkit  stack liftReturn: {"midway":true,"end":20}
+webkit  stack console errors: 0
+webkit  capture keep              interrupt  : board pointermove > board down > page selectstart > board pointermove > interrupted, capture held > board pointermove > board pointerup > board lostpointercapture; selected 1 characters
+webkit  capture keep              next click : rail click
+webkit  capture keep              open dialog: board pointermove > board down > board pointermove > page dragstart > interrupted, capture held; dialog open true
+webkit  capture keep              release btn: none
+webkit  capture keep              next click : board pointermove > board pointerup > board lostpointercapture > dialog click
+webkit  capture keep              typing     : 456
+webkit  capture release           interrupt  : board pointermove > board down > page selectstart > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 1 characters
+webkit  capture release           next click : rail click
+webkit  capture release           open dialog: board pointermove > board down > board pointermove > page dragstart > interrupted, capture free; dialog open true
+webkit  capture release           release btn: board lostpointercapture
+webkit  capture release           next click : dialog click
+webkit  capture release           typing     : 456
+webkit  capture release-board     interrupt  : board pointermove > board down > board pointermove > page selectstart > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 1 characters
+webkit  capture release-board     next click : rail click
+webkit  capture release-board     open dialog: board pointermove > board down > board pointermove > page dragstart > interrupted, capture free; dialog open true
+webkit  capture release-board     release btn: board lostpointercapture
+webkit  capture release-board     next click : dialog click
+webkit  capture release-board     typing     : 456
+webkit  capture release-page      interrupt  : board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 0 characters
+webkit  capture release-page      next click : rail click
+webkit  capture release-page      open dialog: board pointermove > board down > board pointermove > interrupted, capture free; dialog open true
+webkit  capture release-page      release btn: board lostpointercapture > page selectstart
+webkit  capture release-page      next click : dialog click
+webkit  capture release-page      typing     : 456
+webkit  capture release-mousedown interrupt  : board pointermove > board down > board pointermove > interrupted, capture free > board lostpointercapture > board pointermove; selected 0 characters
+webkit  capture release-mousedown next click : rail click
+webkit  capture release-mousedown open dialog: board pointermove > board down > board pointermove > interrupted, capture free; dialog open true
+webkit  capture release-mousedown release btn: board lostpointercapture
+webkit  capture release-mousedown next click : dialog click
+webkit  capture release-mousedown typing     : 456
+webkit  rail 1024x576 share 0.105: {"card":126,"font":13.2,"box":"99x204","row":25.5,"faults":["tight Deal999999999"]}
+webkit  rail 1024x576 share 0.1: {"card":126,"font":12.6,"box":"99x204","row":25.5,"faults":[]}
+webkit  rail 1024x576 share 0.095: {"card":126,"font":11.9,"box":"99x204","row":25.5,"faults":[]}
+webkit  rail 684x385 share 0.105: {"card":84,"font":8.8,"box":"66x136","row":17,"faults":["tight Deal999999999"]}
+webkit  rail 684x385 share 0.1: {"card":84,"font":8.4,"box":"66x136","row":17,"faults":["tight Deal999999999"]}
+webkit  rail 684x385 share 0.095: {"card":84,"font":8,"box":"66x136","row":17,"faults":[]}
+webkit  rail 1440x810 share 0.105: {"card":177,"font":18.6,"box":"139x286","row":35.8,"faults":["tight Deal999999999"]}
+webkit  rail 1440x810 share 0.1: {"card":177,"font":17.7,"box":"139x286","row":35.8,"faults":[]}
+webkit  rail 1440x810 share 0.095: {"card":177,"font":16.8,"box":"139x286","row":35.8,"faults":[]}
+webkit  rail 1920x950 share 0.105: {"card":207,"font":21.8,"box":"163x336","row":42,"faults":["tight Deal999999999"]}
+webkit  rail 1920x950 share 0.1: {"card":207,"font":20.7,"box":"163x336","row":42,"faults":[]}
+webkit  rail 1920x950 share 0.095: {"card":207,"font":19.7,"box":"163x336","row":42,"faults":[]}

@@ -1,0 +1,12 @@
+import './capture.css';
+const board = document.getElementById('board')!, dialog = document.getElementById('dialog') as HTMLDialogElement; const log: string[] = []; let pointer: number | null = null; const release = location.hash.startsWith('#release');
+const note = (line: string) => { if (log[log.length - 1] !== line) log.push(line); };
+board.addEventListener('pointerdown', (e) => { board.setPointerCapture(e.pointerId); pointer = e.pointerId; note('board down'); });
+for (const type of ['pointermove', 'pointerup', 'lostpointercapture'] as const) board.addEventListener(type, () => note(`board ${type}`));
+document.getElementById('start')!.addEventListener('click', () => note('dialog click')); document.getElementById('rail')!.addEventListener('click', () => note('rail click'));
+addEventListener('keydown', (e) => { if (e.key !== 'n' && e.key !== 'i') return; if (release && pointer !== null && board.hasPointerCapture(pointer)) board.releasePointerCapture(pointer); note(`interrupted, capture ${pointer !== null && board.hasPointerCapture(pointer) ? 'held' : 'free'}`); if (e.key === 'n') dialog.showModal(); });
+for (const type of ['dragstart', 'selectstart'] as const) document.addEventListener(type, () => note(`page ${type}`));
+if (location.hash === '#release-board') board.classList.add('noselect');
+if (location.hash === '#release-page') document.body.classList.add('noselect');
+if (location.hash === '#release-mousedown') board.addEventListener('mousedown', (e) => e.preventDefault());
+Object.assign(window, { selected: () => getSelection()?.toString().trim().length ?? 0, taken: () => log.splice(0), close: () => dialog.close() });

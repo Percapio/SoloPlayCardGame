@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Solitaire</title>
+    <link rel="icon" type="image/svg+xml" href="./cards/back.svg">
+    <script type="module" src="./src/ui/main.ts"></script>
+  </head>
+  <body>
+    <main id="table" hidden>
+      <div id="board" role="group" aria-label="Cards"></div>
+      <section id="rail" aria-label="Game">
+        <dl>
+          <div><dt>Deal</dt><dd id="rail-deal"></dd></div>
+          <div><dt>Draw</dt><dd id="rail-draw"></dd></div>
+          <div><dt>Time</dt><dd id="rail-time"></dd></div>
+          <div><dt>Moves</dt><dd id="rail-moves"></dd></div>
+          <div><dt>Points</dt><dd id="rail-points"></dd></div>
+        </dl>
+        <button type="button" id="rail-undo">Undo</button>
+        <button type="button" id="rail-new-game">New game</button>
+        <button type="button" id="rail-finish">Finish</button>
+      </section>
+    </main>
+
+    <div id="notices"></div>
+
+    <dialog id="new-game" aria-labelledby="new-game-title">
+      <h2 id="new-game-title">New game</h2>
+      <fieldset>
+        <legend>Cards drawn at a time</legend>
+        <label><input type="radio" name="draw-mode" id="draw-one" value="1"> One</label>
+        <label><input type="radio" name="draw-mode" id="draw-three" value="3"> Three</label>
+      </fieldset>
+      <fieldset>
+        <legend>Deal</legend>
+        <label><input type="radio" name="deal-choice" id="deal-random" value="random"> Random</label>
+        <label><input type="radio" name="deal-choice" id="deal-typed" value="typed"> Number</label>
+        <input type="text" id="deal-number" inputmode="numeric" autocomplete="off" spellcheck="false" aria-label="Deal number" aria-describedby="deal-hint">
+        <p id="deal-hint">From 1 to 999 999 999</p>
+      </fieldset>
+      <div class="actions">
+        <button type="button" id="new-game-start" autofocus>Start</button>
+        <button type="button" id="new-game-restart"></button>
+        <button type="button" id="new-game-cancel">Cancel</button>
+      </div>
+      <p class="credit">Card faces by Adrian Kennard, CC0</p>
+    </dialog>
+
+    <dialog id="win-panel" aria-labelledby="win-title">
+      <h2 id="win-title">You won</h2>
+      <dl>
+        <div><dt>Time</dt><dd id="win-time"></dd></div>
+        <div><dt>Moves</dt><dd id="win-moves"></dd></div>
+        <div><dt>Points</dt><dd id="win-points"></dd></div>
+      </dl>
+      <div class="actions">
+        <button type="button" id="win-random" autofocus>New random deal</button>
+        <button type="button" id="win-replay">Replay this deal</button>
+        <button type="button" id="win-close">Close</button>
+      </div>
+    </dialog>
+  </body>
+</html>
