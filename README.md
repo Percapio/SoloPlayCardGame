@@ -160,7 +160,7 @@ The game has been tested on Windows 11 only. It should run on macOS and Linux, b
 
 [`Architecture`](Architecture) holds the design: [`PROJECT.md`](Architecture/PROJECT.md) lists the project's rules and
 decisions, and the plan beside it explains why the code is the way it is. The project was designed and built with AI
-tools. `CLAUDE.md` and `.github/copilot-instructions.md` are their instructions, and you can ignore both.
+tools.
 
 ## Credits and licence
 
