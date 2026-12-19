@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Closed. Audited and ruled on (§17), built and verified 2026-12-19 (§18). AC6, the user's playtest, is still open. |
+| **Status** | Closed. Audited and ruled on (§17), built and verified 2026-12-19 (§18). The user's playtest passed the same day (AC6). |
 | **Builds on** | `Architecture/PROJECT.md` v0.2. There is no earlier plan and no product code yet. |
 | **Evidence** | Paths starting with `ref:` are under `Architecture/reference/` |
 
@@ -770,7 +770,7 @@ Severities are the auditor's unless a change is shown.
 
 ## 18. Implementation record
 
-Built 2026-12-19, steps 1 to 5. Nothing is committed: the repository has been initialised and holds no commit yet.
+Built 2026-12-19, steps 1 to 5.
 
 ### Results
 
@@ -781,7 +781,7 @@ Built 2026-12-19, steps 1 to 5. Nothing is committed: the repository has been in
 | AC3 | Pass. 139 tests, B0–B13 in Edge 159.0.4402.55, Chrome 159.0.8154.108, Firefox 162.0.1 and WebKit 27.2. The 9 skipped are AC4's screenshots, taken in Edge only. Run twice more without AC4: 272 of 272 | `g3-browsers.log` |
 | AC4 | Pass. Claude looked at all fifteen: every rank and suit readable, nothing cut off, nothing over the stats. The New game dialog was widened afterwards, retaken and looked at again | `screens/` |
 | AC5 | Pass. 251,666 bytes for 56 files, 0.252 MB | `g5-size.txt` |
-| AC6 | **Open.** The user's playtest | below |
+| AC6 | Pass. The user, 2026-12-19: "tested and runs well". Nothing was listed as feeling wrong | — |
 
 Also measured, outside the plan's tests: 10,000 stock turns on the real page in Edge. The next turn was refused with the
 `MOVE_LIMIT` notice, an undo took 2.3 ms and cleared it, and play went on.
@@ -813,7 +813,7 @@ Status. §2: a row for the tested browsers. §5 and §7: the 32-character limit,
 
 ### Left for the user
 
-Run `npm run play` in the project folder, play one game with draw one and one with draw three, and note anything that feels
+Done (AC6). The request was: run `npm run play` in the project folder, play one game with draw one and one with draw three, and note anything that feels
 wrong. Worth a look: how fast the cards glide, how close a drop has to be, whether a tap picks the card you expect, and the
 size of the stats text. Stop the server with Ctrl+C before running the browser tests, because Vite allows one preview per
 project.

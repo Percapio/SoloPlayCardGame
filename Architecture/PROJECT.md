@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | v0.4, 2026-12-19. Build 1 (PlayableBoard) is built and verified; the user's playtest is open. Desktop only. Items marked **PENDING** are open (§10); don't cite them as settled. §3 and §6 stand: that audit raised nothing against them. |
+| **Status** | v0.5, 2026-12-19. Feature complete for now with build 1 (PlayableBoard), which is verified and playtested. Builds 2 and 3 are on hold (S26). Desktop only. Items marked **PENDING** are open (§10); don't cite them as settled. §3 and §6 stand: that audit raised nothing against them. |
 | **Read by** | Claude (imported by `CLAUDE.md`) and the auditor (`.github/copilot-instructions.md`). It outranks Claude's memory. |
 | **Budget** | Under 200 lines. Design detail belongs in plans (`Architecture/YYYYMMDD-<Name>.md`). |
 
@@ -12,6 +12,7 @@ or tablet layout, and no server, accounts, ads or analytics.
 
 The first version comes in three builds, each with its own plan and audit: the playable board; saves,
 personal bests, deal links, installing and offline play; then the final look, animation and four-colour suits.
+Only the first is built. The other two are on hold (S26).
 
 **House rules**
 - 28 cards go to seven columns of 1 to 7 cards, the last of each face up. The other 24 are the stock.
@@ -175,6 +176,7 @@ changed my mind about the mobile version. desktop / web app only").
 | S23 | Releasing pointer capture mid-press needs `mousedown`'s default action prevented on the board. Otherwise text gets selected, and the next press in Edge and Chrome is lost to dragging it. | §2 | same file |
 | S24 | The shuffle as built in `src/core/shuffle.ts` gives the four golden deals, and `src/core` replays the golden games and finishes exactly. It freezes at the first release (R3). | Node 24.14.0 | `tests/fixtures/golden-games.json`, `reports/playable-board/g2-tests.log` |
 | S25 | Vitest has to start from the folder's real path, through `npm test`. Started from a lower-case drive letter (`d:\`) it loads itself twice and no test registers. | Vitest 5.1.2 | `tools/unit-tests.mjs`; PlayableBoard §18 |
+| S26 | The project is feature complete for now with build 1. Builds 2 and 3 are on hold, so what S2, S15 and S18–S20 promise beyond build 1 isn't built. They still hold if work resumes. | — | User, 2026-12-19: "project is feature complete for now" |
 
 ## 10. Open items
 
